@@ -104,7 +104,7 @@ Public releases and extensions you can open today: installers, docs, and tools t
 
 ### Tabwrite (v1.1.0)
 Ask and Act on the page you are viewing with any OpenAI-compatible model. Local-first Chrome side panel.
-/projects/tabwrite/
+/projects/tabwrite/release/
 
 ### PageBuilder (Release)
 Local-first visual page builder (Terracraft Studio). Design on a canvas, refine in code, export HTML, PDF, or ZIP, with optional MCP partners on your machine.
