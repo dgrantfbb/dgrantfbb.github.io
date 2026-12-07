@@ -19,10 +19,6 @@ A practice, not a pitch deck. Software engineering shaped by curiosity, practica
 
 A selection of engineering work spanning full-stack applications, multitenant architecture, frontend systems, infrastructure, and reusable development frameworks. Each project reflects a different set of problems I've had the opportunity to solve.
 
-### Tabwrite
-00: Chrome extension · MV3 · WXT (/projects/tabwrite/)
-Ask and Act on the page you are viewing with any OpenAI-compatible model. Local-first Chrome side panel.
-
 ### FullBeauty Brands
 03: Commerce platform · Next.js (https://www.womanwithin.com/)
 A rebuild of an 18-site multitenant application. A shared platform approach to a broad family of retail experiences.
