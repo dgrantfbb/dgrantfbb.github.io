@@ -27,14 +27,6 @@ A consumer product for recording voice messages that deliver on future milestone
 AI business automation · Laravel · AI (https://defywith.ai/)
 An AI-powered business automation platform designed to help small businesses automate operational workflows. Built with Laravel and integrated AI services, the platform combines business logic, workflow orchestration, and AI-assisted task execution.
 
-### PageBuilder
-Local-first tooling · Desktop · MCP (https://github.com/dgrantfbb/PageBuilder-Releases)
-Local-first visual page builder (Terracraft Studio). Design on a canvas, refine in code, export HTML, PDF, or ZIP, with optional MCP partners on your machine.
-
-### Local SME
-RAG / knowledge · Local AI · RAG (https://github.com/dgrantfbb/LocalSME-Releases)
-RAG-powered knowledge Q&A with citations on your machine. Ingest docs and sites, ask grounded questions, and hand off when the model needs a human.
-
 ### FullBeauty Brands
 Commerce platform · Next.js · Multitenant (https://www.womanwithin.com/)
 A rebuild of an 18-site multitenant ecommerce application. A shared platform approach to a broad family of retail experiences.
@@ -102,9 +94,9 @@ State: Ongoing
 Product ideas including a local knowledge agent, a desktop audio app, and a Laravel commerce CMS.
 State: Mixed stages
 
-## Field notes
+## Apps I shipped.
 
-Public releases and extensions you can open today: installers, docs, and tools that already ship.
+Applications I built and released—installers, docs, and tools you can open today.
 
 ### Tabwrite (v1.1.0)
 Ask and Act on the page you are viewing with any OpenAI-compatible model. Local-first Chrome side panel.
