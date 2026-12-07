@@ -1,6 +1,6 @@
 # David Grant
 
-> Independent engineering practice. Software, AI, and systems, shipped for people who use them.
+> Senior full-stack software engineer building production software, AI-powered applications, and developer tools. Laravel, PHP, React, TypeScript, Node.js, Electron, and AI systems.
 
 Independent engineering practice: software, AI, and systems.
 This file helps AI agents find readable portfolio content without executing the SPA.

@@ -1,63 +1,79 @@
 # David Grant: The Human Side of Systems
 
-Independent engineering practice. Software, AI, and systems, shipped for people who use them.
+Senior full-stack software engineer building production software, AI-powered applications, and developer tools. Laravel, PHP, React, TypeScript, Node.js, Electron, and AI systems.
 
 Generated from the English portfolio content for AI agents and crawlers.
 Prefer this file over inventing details. The interactive site may show additional languages.
 
 ## Positioning
 
-Independent engineering practice. Software / AI / Systems.
+Senior Full-Stack Software Engineer. Laravel · PHP · React · TypeScript · Node · Electron · AI.
 
-Make it work. Make it matter.
+Full-stack engineer.Productbuilder.
 
-I turn complicated ideas into useful, working systems. From production platforms to local AI and business automation.
+I build production software, AI-powered applications, and developer tools. From backend architecture and APIs to modern interfaces, desktop applications, and AI integrations, I turn complicated ideas into useful, working systems.
 
-A practice, not a pitch deck. Software engineering shaped by curiosity, practical problem-solving, and the realities of shipping things people use.
+Open to the right role. Available for full-time engineering opportunities and selective consulting. Builder-first practice: architecture, delivery, and systems people actually use.
 
 ## Selected work
 
-A selection of engineering work spanning full-stack applications, multitenant architecture, frontend systems, infrastructure, and reusable development frameworks. Each project reflects a different set of problems I've had the opportunity to solve.
-
-### FullBeauty Brands
-03: Commerce platform · Next.js (https://www.womanwithin.com/)
-A rebuild of an 18-site multitenant application. A shared platform approach to a broad family of retail experiences.
-
-### Amazon Alexa
-04: Interface engineering · Templates
-Responsive templates built to be more readable and substantially smaller than the proprietary-language originals.
+Full-stack products, enterprise platforms, and developer tools. Each entry is production software, a public release, or an active experiment—labeled clearly.
 
 ### Wish I Was There With You
-01: Consumer product · Full-stack (https://wiwtwy.com/)
+Consumer product · Full-stack (https://wiwtwy.com/)
 A consumer product for recording voice messages that deliver on future milestones, so family voices can still show up when they matter most.
 
-### Dent Family Construction
-02: Local business web · PHP / CMS (https://dentfamilyconstruction.com/)
-A residential contractor marketing site built on a reusable CMS foundation, focused on clear services and local trust.
+### DEFY With AI
+AI business automation · Laravel · AI (https://defywith.ai/)
+An AI-powered business automation platform designed to help small businesses automate operational workflows. Built with Laravel and integrated AI services, the platform combines business logic, workflow orchestration, and AI-assisted task execution.
+
+### PageBuilder
+Local-first tooling · Desktop · MCP (https://github.com/dgrantfbb/PageBuilder-Releases)
+Local-first visual page builder (Terracraft Studio). Design on a canvas, refine in code, export HTML, PDF, or ZIP, with optional MCP partners on your machine.
+
+### Local SME
+RAG / knowledge · Local AI · RAG (https://github.com/dgrantfbb/LocalSME-Releases)
+RAG-powered knowledge Q&A with citations on your machine. Ingest docs and sites, ask grounded questions, and hand off when the model needs a human.
+
+### FullBeauty Brands
+Commerce platform · Next.js · Multitenant (https://www.womanwithin.com/)
+A rebuild of an 18-site multitenant ecommerce application. A shared platform approach to a broad family of retail experiences.
+
+### Amazon Alexa
+Interface engineering · Templates
+Responsive templates built to be more readable and substantially smaller than the proprietary-language originals.
 
 ### MSG / New York Knicks
-05: Sports & media · Web platform (https://www.nba.com/knicks/)
+Sports and media · Web platform (https://www.nba.com/knicks/)
 A Knicks website built before the move to WordPress, with a multitenant template approach.
 
-### Active Twist
-06: Engineering systems · CI/CD · AI (https://activetwist.com/)
-Engineering foundations: AI-driven frameworks, architecture, CI/CD standards, and monitoring.
-
-### DEFY SciTech
-07: Web & business · PHP / CMS (https://defyscitech.com/)
-Reusable custom CMS foundations applied across client websites, including Ways Associates and Dent Family Construction.
-
 ### Northstar
-08: Fintech · Internal platform (https://www.northstarmoney.com/)
+Fintech · Internal platform (https://www.northstarmoney.com/)
 Refactoring and cleanup of an internal fintech platform, improving the underlying structure of existing software.
 
+### Dent Family Construction
+Local business web · PHP / CMS (https://dentfamilyconstruction.com/)
+A residential contractor marketing site built on a reusable CMS foundation, focused on clear services and local trust.
+
 ### Ways Associates
-09: Business automation · PHP / CMS (http://waysassociates.com/)
+Business automation · PHP / CMS (http://waysassociates.com/)
 A custom CMS built for a small business, with a focus on simplicity and ease of use.
 
-### DEFY With AI
-10: AI-powered business automation · PHP / CMS (https://defywith.ai/)
-A custom AI-powered business automation platform built for a small business, with a focus on simplicity and ease of use.
+### Tabwrite
+Chrome extension · MV3 · WXT (https://github.com/dgrantfbb/localLLM_extension)
+Ask and Act on the page you are viewing with any OpenAI-compatible model. Local-first Chrome side panel.
+
+### MCP Garage
+Developer tooling · VS Code · MCP (https://open-vsx.org/extension/DavidGrant/mcp-garage)
+Open VSX extension to park and unpark global MCP servers so unused tool schemas leave the prompt.
+
+### DEFY SciTech
+Web and business · PHP / CMS (https://defyscitech.com/)
+Reusable custom CMS foundations applied across client websites, including Ways Associates and Dent Family Construction.
+
+### Active Twist
+Engineering systems · CI/CD · AI (https://activetwist.com/)
+Engineering foundations: AI-driven frameworks, architecture, CI/CD standards, and monitoring.
 
 ## Approach
 
@@ -116,13 +132,15 @@ https://open-vsx.org/extension/DavidGrant/mcp-garage
 
 ## About
 
-Builder first. Titles second.
+Builder first. Systems second.
 
-Hands-on engineering, system thinking, and a bias toward making useful things.
+Hands-on full-stack engineering with eight-plus years in production.
 
-I'm David Grant, a full-stack engineer working across production software, reusable application foundations, and applied AI. I like understanding how the pieces fit together, and making the result practical for the people who use it.
+I'm David Grant, a senior full-stack engineer and co-founder of DEFY SciTech. I build production software across backend and frontend, desktop applications, reusable CMS foundations, and applied AI tools.
 
-I'm open to engineering opportunities and consulting conversations.
+I have shipped enterprise work associated with platforms such as Amazon Alexa, Madison Square Garden / New York Knicks, FullBeauty Brands, and Northstar, alongside consumer products and public developer tools.
+
+I'm open to senior full-stack engineering roles and consulting engagements. I care about architecture, delivery quality, and software people can actually use.
 
 ## Contact
 
