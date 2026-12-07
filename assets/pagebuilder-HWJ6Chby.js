@@ -1,1 +1,0 @@
-import{i as e,n as t,s as n,t as r}from"./src-DdpJQiXi.js";import{i,t as a}from"./CaseStudyPage-YlMwCw-Q.js";var o=n(e(),1),s=n(t(),1),c=r();(0,s.createRoot)(document.getElementById(`root`)).render((0,c.jsx)(o.StrictMode,{children:(0,c.jsx)(a,{data:i})}));
