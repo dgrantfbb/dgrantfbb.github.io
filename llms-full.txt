@@ -59,14 +59,6 @@ A residential contractor marketing site built on a reusable CMS foundation, focu
 Business automation · PHP / CMS (http://waysassociates.com/)
 A custom CMS built for a small business, with a focus on simplicity and ease of use.
 
-### Tabwrite
-Chrome extension · MV3 · WXT (https://github.com/dgrantfbb/localLLM_extension)
-Ask and Act on the page you are viewing with any OpenAI-compatible model. Local-first Chrome side panel.
-
-### MCP Garage
-Developer tooling · VS Code · MCP (https://open-vsx.org/extension/DavidGrant/mcp-garage)
-Open VSX extension to park and unpark global MCP servers so unused tool schemas leave the prompt.
-
 ### DEFY SciTech
 Web and business · PHP / CMS (https://defyscitech.com/)
 Reusable custom CMS foundations applied across client websites, including Ways Associates and Dent Family Construction.
